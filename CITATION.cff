@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "intake-manifest: Deterministic Records-Intake Archive Completeness Verifier"
+version: "0.1.0"
+date-released: "2026-12-22"
+license: "MIT"
+repository-code: "https://github.com/ReforgePsychiatry/intake-manifest"
+authors:
+  - family-names: "Dionne"
+    given-names: "Michael R."
+    affiliation: "Reforge Psychiatry LLC"
+keywords:
+  - clinical-ai
+  - ai-safety
+  - deterministic-verification
+  - healthcare-ai
+  - synthetic-data
